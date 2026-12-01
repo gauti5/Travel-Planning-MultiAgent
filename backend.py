@@ -47,8 +47,9 @@ if not GROQ_API_KEY:
 # =========================
 
 llm = ChatGroq(
-    model="qwen/qwen3.8-27b",
-    api_key=GROQ_API_KEY
+    model="openai/gpt-oss-120b",
+    api_key=GROQ_API_KEY,
+    max_tokens=900
 )
 
 
